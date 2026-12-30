@@ -1,13 +1,13 @@
 # policy-reasoning-bench
 
-72 hand-built cases testing conceptual reasoning across the three areas
-Anthropic's Conceptual Reasoning Fellowship names: **philosophy** (24),
+72 hand-built cases testing conceptual reasoning across three areas:
+**philosophy** (24),
 **economics** (24), and **law/policy** (24).
 
 ## Problem
 
-Most eval sets test recall: does the model know the answer? The fellowship
-work is about *reasoning* — applying a principle to a new situation,
+Most eval sets test recall: does the model know the answer? This bench
+is about *reasoning* — applying a principle to a new situation,
 tracing an incentive through its behavioral consequences, or classifying a
 novel AI deployment under a regulatory framework. This bench isolates that:
 every case asks the model to *apply*, not *recite*.
